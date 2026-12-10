@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal stories, quiet observations, and notes from life." />
+  <meta name="theme-color" content="#FCF7D7" />
+  <title>Starvius — Personal Stories</title>
+
+  <!-- Warm editorial typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..600;1,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand-row">
+        <a href="./" class="site-title" id="site-home-link">
+          <span class="site-mark" aria-hidden="true"></span>
+          Starvius
+        </a>
+        <span class="site-badge">personal notes</span>
+      </div>
+      <p class="site-tagline">
+        A quiet notebook of personal stories, memories, and small things worth remembering.
+      </p>
+    </header>
+
+    <main id="app" class="site-main" aria-live="polite">
+      <div class="loading-state">Loading stories…</div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Written by hand, kept simple.</span>
+        <a href="#top" class="back-to-top" id="back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./markdown.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
